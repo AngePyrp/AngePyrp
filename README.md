@@ -23,7 +23,7 @@ Here are some ideas to get you started:
 ```javascript
 const Angelos = {
   role: "Junior Web Developer",
-  location: "Tripoli, Greece",
+  location: "Greece",
   
   technicalSkills: {
     frontend: ["HTML", "CSS3", "JavaScript (ES6+)", "React.js", "Next.js", "Redux"],
