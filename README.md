@@ -1,7 +1,7 @@
 ##  Hi there! 👋
 I'm Angelos, a passionate Junior Web Developer from Greece 🇬🇷.
 
-I hold a MSc in Computer Science and I enjoy building things that I find interesting and useful to me!
+I hold a MSc in Computer Science and I enjoy building things that I find interesting and useful!
 
 Love working on technically challenging projects that bring the best out of the web and enjoy the thrill of making what I want possible!
 
